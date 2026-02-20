@@ -35,22 +35,5 @@ FP32'den INT8'e geçiş yapıldığında elde edilen kazanımlar:
 
 ---
 
-## 💻 Kurulum ve Derleme (Build Instructions)
-Proje, herhangi bir ek kütüphane gerektirmeksizin standart C derleyicileriyle derlenebilir.
-
-1. Depoyu klonlayın:
-   git clone https://github.com/kullaniciadi/TinyML-Tensor-Project.git
-
-2. Kaynak kodun bulunduğu dizine gidin:
-   cd TinyML-Tensor-Project
-
-3. GCC ile derleyin:
-   gcc main.c -o tensor_demo -lm
-
-4. Uygulamayı çalıştırın:
-   ./tensor_demo
-
----
-
 #### **Geliştirici:** Hasan Çabuk
 #### **Üniversite:** Kırklareli Üniversitesi 1.Sınıf
